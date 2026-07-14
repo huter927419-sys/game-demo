@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="54" fill="#faf8f4" stroke="#e6e1d8"/>
+  <path d="M100 200 Q180 80 260 200 Q180 240 100 200Z" fill="none" stroke="#6d9f78" stroke-width="4"/>
+  <text x="60" y="108" text-anchor="middle" fill="#9a948c" font-size="11" font-family="serif">扇</text>
+</svg>

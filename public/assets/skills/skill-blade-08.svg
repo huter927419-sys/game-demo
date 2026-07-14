@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440" fill="none">
+  <rect width="360" height="440" rx="14" fill="#faf8f4"/>
+  <rect x="16" y="16" width="328" height="408" rx="10" fill="#fff" stroke="#e6e1d8"/>
+  <path d="M36 200 H324" stroke="#e6e1d8" stroke-width="2" opacity="0.6"/>
+  <path d="M50 170 Q180 110 310 210" stroke="#c55b47" stroke-width="14" stroke-linecap="round" opacity="0.8"/>
+  <path d="M50 170 Q180 110 310 210" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.35"/>
+  <text x="180" y="380" text-anchor="middle" fill="#2f2d2a" font-size="20" font-family="Noto Serif SC, serif" letter-spacing="4">【开天斩】</text>
+  <text x="180" y="410" text-anchor="middle" fill="#9a948c" font-size="11" font-family="sans-serif">招式占位</text>
+</svg>

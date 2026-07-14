@@ -1,0 +1,76 @@
+/* 《仙兵仙将》视觉设计令牌 · 烟汀青琅 */
+
+:root {
+  /* 主色调：冷青薄雾，避开暖米黄 */
+  --color-page: #eef3f1;
+  --color-page-deep: #e0eae5;
+  --color-card: #f7faf8;
+  --color-text: #1e2a28;
+  --color-text-sub: #5c6e68;
+  --color-divider: #d0dbd6;
+
+  /* 品质 */
+  --quality-common: #9aa8a3;
+  --quality-fine: #3f9a72;
+  --quality-spirit: #4a7fb8;
+  --quality-immortal: #c9a24a;
+  --quality-divine: #c74b3b;
+
+  /* 属性 */
+  --attr-hp: #3f9a72;
+  --attr-atk: #c55b47;
+  --attr-def: #5b84a8;
+  --attr-spi: #6a7db8;
+  --attr-luck: #c9a24a;
+  --attr-exp: #4c91d9;
+  --attr-gold: #b8963a;
+
+  /* 气运 */
+  --fortune-curse: #4a5450;
+  --fortune-flat: #84948e;
+  --fortune-luck: #3f9a72;
+  --fortune-smallLuck: #b8963a;
+  --fortune-greatLuck: #d8e8e0;
+  --fortune-destiny: #f0f6f3;
+
+  /* 血条 */
+  --hp-normal: #3f9a72;
+  --hp-hit: #c6453b;
+  --hp-heal: #4fb87a;
+  --hp-shield: #69a7d8;
+
+  /* 品牌强调：青琅（变量名 gold 保留兼容旧引用） */
+  --color-gold: #3d7a6a;
+  --color-gold-soft: rgba(61, 122, 106, 0.24);
+  --color-accent-rgb: 61, 122, 106;
+  --color-accent-bright: #4f9a86;
+  --color-mist: #d7e4de;
+  --color-ink: #1e2a28;
+
+  /* 朱印（印章 / 斗印，与主色分离） */
+  --color-seal: #b43c34;
+  --color-seal-deep: #7a2620;
+  --color-seal-rgb: 180, 60, 52;
+
+  --shadow-ui: 0 4px 16px rgba(30, 42, 40, 0.07);
+  --shadow-card: 0 8px 24px rgba(30, 42, 40, 0.06);
+
+  /* 字体 */
+  --font-body: 'Noto Sans SC', 'PingFang SC', 'HarmonyOS Sans SC', sans-serif;
+  --font-title: 'Noto Serif SC', 'Noto Sans SC', sans-serif;
+  --font-brush: 'Zhi Mang Xing', 'Liu Jian Mao Cao', 'Noto Serif SC', cursive;
+
+  /* 按钮 */
+  --btn-radius: 16px;
+  --btn-height: 56px;
+
+  /* 布局 */
+  --safe-top: max(1.25rem, env(safe-area-inset-top));
+  --safe-bottom: max(1rem, env(safe-area-inset-bottom));
+  --nav-height: 4.25rem;
+
+  /* 动效 */
+  --ease-zen: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-slow: 520ms;
+  --duration-mist: 880ms;
+}

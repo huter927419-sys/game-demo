@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440" fill="none">
+  <rect width="360" height="440" rx="14" fill="#faf8f4"/>
+  <path d="M50 220 Q180 120 310 240" stroke="#b58a45" stroke-width="12" stroke-linecap="round" opacity="0.75"/>
+  <text x="180" y="400" text-anchor="middle" fill="#9a948c" font-size="14" font-family="serif">招式占位</text>
+</svg>

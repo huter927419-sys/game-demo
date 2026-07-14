@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#cce8ee"/>
+  <circle cx="640" cy="80" r="52" fill="#f5ecd8" opacity="0.9"/>
+  <path d="M0 340 Q200 260 400 310 T800 290 V500 H0Z" fill="#5aabbe" opacity="0.75"/>
+  <path d="M80 360 Q300 200 520 320 T800 240 V500 H80Z" fill="#2d7a8f" opacity="0.85"/>
+  <text x="400" y="42" text-anchor="middle" fill="#fff" font-size="22" font-family="Noto Serif SC, serif" letter-spacing="6" opacity="0.85">东海龙宫</text>
+  <text x="400" y="470" text-anchor="middle" fill="#fff" font-size="12" font-family="sans-serif" opacity="0.5">背景占位</text>
+</svg>
